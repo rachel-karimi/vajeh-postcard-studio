@@ -392,14 +392,16 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#nav').classList
 render();
 
 
+
 const momentBacks = {
-  '01': '1.webp',
-  '02': '5.webp',
-  '03': '4.webp',
-  '04': '6.webp',
-  '05': '3.webp',
-  '06': '2.webp'
+  '01': '1.jpg',
+  '02': '5.jpg',
+  '03': '4.jpg',
+  '04': '6.jpg',
+  '05': '3.jpg',
+  '06': '2.jpg'
 };
+
 
 function momentBackFile(card) {
   return './assets/moments/backs/' + momentBacks[card.key];
