@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f3f4ee">
+  <title>واژه | استودیوی کارت‌پستال</title>
+  <meta name="description" content="کارت‌پستال‌های فیزیکی و دیجیتال واژه؛ لحظه، دلتنگی، قول و رد اثر.">
+  <link rel="icon" href="./assets/vajeh.webp">
+  <link rel="preload" href="./assets/vazirmatn.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./stories.js"></script>
+  <script defer src="./catalog.js"></script>
+  <script defer src="./moments.js"></script>
+  <script defer src="./assets/vendor/qr.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" onclick="event.preventDefault();document.querySelector('main').focus()">رفتن به محتوا</a>
+  <header>
+    <div class="wrap head">
+      <a class="logo" href="#home" aria-label="واژه، خانه"><img src="./assets/vajeh.webp" alt="واژه"></a>
+      <nav id="nav" aria-label="ناوبری اصلی">
+        <a href="#home">خانه</a><a href="#shop">فروشگاه</a><a href="#about">درباره من</a><a href="#contact">ارتباط با واژه</a>
+      </nav>
+      <div class="head-tools">
+        <a class="tool account-tool" href="#profile" aria-label="پنل کاربری"><span data-icon="user"></span><span class="tool-label">پنل کاربری</span></a>
+        <a class="tool cart-tool" href="#cart" aria-label="سبد خرید"><span data-icon="bag"></span><span id="cart-count" class="count">۰</span></a>
+        <button id="menu" class="tool menu" type="button" aria-label="منو" aria-expanded="false" aria-controls="nav"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer>
+    <div class="wrap foot"><a class="logo" href="#home"><img src="./assets/vajeh.webp" alt="واژه"></a><p>سکوت، واژه میشود.</p></div>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="dialog-frame"><button class="tool close" type="button" aria-label="بستن"><span data-icon="close"></span></button><div id="modal-content"></div></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
